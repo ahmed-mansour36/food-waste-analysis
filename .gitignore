@@ -1,0 +1,20 @@
+# data: the dataset is not redistributed here
+*.csv
+data/
+
+# notebook checkpoints
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+
+# python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# editors and os
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
